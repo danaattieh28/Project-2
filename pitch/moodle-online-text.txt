@@ -1,0 +1,11 @@
+Team name: FridgeChef
+
+Members:
+- Mohammad Alaaedine
+- Dana Attieh
+- Sara
+- Lara
+
+GitHub repo: https://github.com/danaattieh28/Project-2
+
+Uploaded: pitch.pdf, architect.md, tester.md, reviewer.md
