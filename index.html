@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FridgeChef: cook from what you have</title>
+  <meta name="description" content="Type the ingredients in your fridge and get recipes you can make right now.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥕</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>FridgeChef <span aria-hidden="true">🥕</span></h1>
+    <p class="tagline">Cook from what you have.</p>
+  </header>
+
+  <main>
+    <form id="search-form" class="search" autocomplete="off">
+      <label for="ingredients">What's in your fridge?</label>
+      <div class="search-row">
+        <input id="ingredients" name="ingredients" type="text"
+               placeholder="e.g. eggs, tomato, cheese" aria-describedby="hint">
+        <button type="submit">Find recipes</button>
+      </div>
+      <p id="hint" class="hint">Separate ingredients with commas. Salt, pepper and water are assumed.</p>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <section id="results" class="results" aria-label="Recipes"></section>
+  </main>
+
+  <footer>
+    Recipes from <a href="https://www.themealdb.com" target="_blank" rel="noopener">TheMealDB</a>.
+    FridgeChef is a student project (CCE/MTE 395, AUST). We don't store anything you type.
+  </footer>
+
+  <script src="js/parse.js"></script>
+  <script src="js/match.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
